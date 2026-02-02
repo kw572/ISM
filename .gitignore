@@ -1,0 +1,14 @@
+# Python
+*.pyc
+__pycache__/
+
+# Data
+*.npy
+best_model.pth
+data/
+
+# macOS
+.DS_Store
+
+# Results
+results/
